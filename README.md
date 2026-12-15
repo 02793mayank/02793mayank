@@ -1,6 +1,6 @@
 <div align="center">
   <div align="center">
-    <img src="./assets/developer-mascot.png" width="400" alt="Developer Mascot">
+    <img src="./Coding Is Fun_ Cozy Developer Desk.png" width="400" alt="Developer Mascot">
   </div>
   <h1>
     Hi there, I'm Mayank Sahu 👋
