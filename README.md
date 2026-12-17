@@ -40,6 +40,13 @@
   <sub>JavaScript</sub>
 - `TAB 04` **[jindal-steel-water-tracker](https://github.com/02793mayank/jindal-steel-water-tracker)**  
   <sub>JavaScript</sub>
+  
+### 💻 Languages and Tools
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cpp,c,python,javascript,html,css,react,nextjs,nodejs,express,flask,fastapi,tailwind,bootstrap,mongodb,mysql,redis,firebase,aws,azure,docker,kubernetes,git,github,gitlab,postman,vscode,figma,vercel,netlify,npm,vite,tensorflow,pytorch,sklearn" />
+  </a>
+</p>
 
 <p align="center">
 <picture>
